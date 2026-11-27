@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body onresize="mostrarmsg()" onload="boasvindas()">
+    
+    <header><h1 style="text-align: center;">Tech-Nova</h1></header>
+    <h2 style="text-align: center;" id="boas"></h2>
+    <p id="msg2"></p>
+    <h2>Evento Onclick</h2>
+    
+    <button onclick="exibirmensagem1()">Conheça os nossos serviços</button>
+    <p id="texto"></p>
+    <h2>Evento Ondblclick</h2>
+    <button  ondblclick= "mudarCor()">Nossos serviços</button>
+   
+    
+    <h2>Evento Onmouseover e Onmouseout</h2>
+    <p id="caixa" 
+    onmouseover="corinicial();" 
+    onmouseout="corfinal();">
+    Suporte técnico
+    </p>
+
+    </div>
+         
+
+        <h2>Evento Onfocus</h2>
+        
+        <input onfocus="limpaTexto()" id="campoTexto" 
+        style="padding: 80px;"
+        placeholder="Digite alguma coisa"
+        value="Já vem com texto">
+        
+        <br><br>
+        <h2>Evento Onchange</h2>
+
+        <input type="text" id="nome"
+        onchange="mostrarTexto2()"
+        placeholder="Digite seu nome">
+        <p id="mensagem"></p>
+        
+        <br><br>
+
+        <br><br>
+        <h2>Evento onblur</h2>
+
+        <input type="text" 
+        onblur="alterarCor()"
+        id="nome1"
+        style="padding: 80px;">
+
+        <h2>Evento Onkeypress</h2>
+        <input type="text" 
+        onkeypress="mostrarTecla()">
+        <p id="msg1"></p>
+
+    <script src="desafio.js"></script>
+</body>
+</html>
